@@ -24,7 +24,6 @@ I'm looking for an opportunity to contribute to a development team, strengthen m
 
 | Project | Overview |
 | :--- | :--- |
-| Professional residency project | Application development, database management, code maintainability and system reliability. |
 | QuePlan! | Collaborative application development with a focus on backend functionality. |
 | [Weather App](https://github.com/ANDY-TONDERSON/weather-app-tecnm) | Academic project focused on weather information. |
 | [Data For All](https://github.com/ANDY-TONDERSON/Data-For-All-1.1) | Collaborative software development project. |
