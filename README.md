@@ -35,7 +35,7 @@ Some of my projects are maintained in private repositories. I share public code 
 - Backend development and database design
 - Software performance, reliability and maintainability
 - Web application development
-- Version control and collaborative development workflows
+- Systems programming
 - Software architecture and continuous learning
 
 ## Let's connect
