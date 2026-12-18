@@ -4,7 +4,7 @@
 
 Based in Cancún, Mexico · Open to work
 
-I'm a recent Computer Systems Engineering graduate interested in backend development, web applications and databases. I enjoy building practical software solutions, improving existing systems and writing code that is reliable, efficient and easy to maintain.
+I'm a recent Computer Systems Engineering graduate interested in fullstack development, web applications, databases and systems programming. I enjoy building practical software solutions, improving existing systems and collaborating on projects.
 
 I'm looking for an opportunity to contribute to a development team, strengthen my technical skills and grow as a software engineer.
 
